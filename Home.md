@@ -32,9 +32,7 @@ Web Guide helps users understand where they are on a webpage, what the page is f
 ### Project Information
 
 - **Version**: 1.0.0
-- **Team**: Team Effin @ iNTUition v12.0
-- **License**: [Add your license here]
-- **Repository**: [Link to your repository]
+- **Team**: Team Effin
 
 ### Contributors
 
