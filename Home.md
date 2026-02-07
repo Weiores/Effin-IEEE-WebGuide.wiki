@@ -18,8 +18,6 @@ Web Guide helps users understand where they are on a webpage, what the page is f
 - **[User Guide](User-Guide)** - How to use the extension
 - **[Technical Documentation](Technical-Documentation)** - Architecture and implementation details
 - **[API Reference](API-Reference)** - API integration documentation
-- **[Contributing](Contributing)** - How to contribute to the project
-- **[FAQ](FAQ)** - Frequently asked questions
 - **[Troubleshooting](Troubleshooting)** - Common issues and solutions
 
 ### Key Features
@@ -44,13 +42,6 @@ Web Guide helps users understand where they are on a webpage, what the page is f
 - Wei Xuan
 - Chan Teik Fei
 - Keith Seah Ken Yi
-
-### Support
-
-If you encounter any issues or have questions, please:
-- Check the [Troubleshooting](Troubleshooting) page
-- Review the [FAQ](FAQ)
-- [Open an issue](../../issues) on GitHub
 
 ---
 
